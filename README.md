@@ -6,7 +6,7 @@
 
 
 <p align="center">
-  <b>Software Engineer | Full Stack & AI Enthusiast</b><br>
+  <b>Full Stack & AI Enthusiast</b><br>
   Focused on architecting scalable backend systems, responsive web apps, and intelligent data pipelines.
 </p>
 
