@@ -11,7 +11,7 @@
 ---
 
 ### About Me & Core Focus
-*  **Full-Stack Engineering:** Developing end to end web applications with seamless user interfaces and high availability server architecture.
+*  **Full Stack Engineering:** Developing end to end web applications with seamless user interfaces and high availability server architecture.
 *  **Backend & Systems:** Crafting clean, scalable RESTful APIs utilizing **Node.js/Express** and **Laravel**.
 *  **Applied AI & ML:** Integrating machine learning models for classification, data analysis, and predictive workflows into production ready web services.
 *  **Engineering Standards:** Implementing modular clean code, MVC pattern, solid API validations, and automated version control workflows.
